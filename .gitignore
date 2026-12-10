@@ -1,0 +1,16 @@
+# Dataset (825 MB) e amostra extraída: o notebook baixa/gera de novo
+data/*.zip
+data/PetImages/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fotos originais com metadados (GPS) - não publicar
+data/_originais/
